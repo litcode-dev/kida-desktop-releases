@@ -1,7 +1,7 @@
 {
   "version": "1.0.2",
   "required": false,
-  "notes": "Release v1.0.2",
+  "notes": "Fixed a crash when quitting Kida",
   "publishedAt": "2026-12-08T14:23:01Z",
   "url": "https://github.com/litcode-dev/kida-desktop-releases/releases/tag/v1.0.2",
   "platforms": {
