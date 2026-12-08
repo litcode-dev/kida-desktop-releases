@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "required": false,
+  "notes": "- Compare the Ableton project path in the platform's form\n- Fix the two unit test failures on Windows\n- Show unit test progress in the Windows CI log\n- Sign and notarize macOS installers in CI\n- Run platform builds on demand and load local release settings\n- Add Developer ID signing and notarization to installer script\n- Bump project version to 1.0.0\n- Keep one standalone app running and route relaunches to it\n- Share .kds setlists with phone and register file types\n- Save setlists as .kds and keep opening legacy .kidaset files",
+  "publishedAt": "2026-12-08T11:41:00Z",
+  "url": "https://github.com/litcode-dev/kida-desktop-releases/releases/tag/v1.0.0",
+  "platforms": {
+    "macos": {
+      "url": "https://github.com/litcode-dev/kida-desktop-releases/releases/download/v1.0.0/Kida-1.0.0.pkg",
+      "dmgUrl": "https://github.com/litcode-dev/kida-desktop-releases/releases/download/v1.0.0/Kida-1.0.0.dmg"
+    },
+    "windows": {
+      "url": "https://github.com/litcode-dev/kida-desktop-releases/releases/download/v1.0.0/Kida-1.0.0-windows-x64-setup.exe"
+    }
+  }
+}
