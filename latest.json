@@ -1,7 +1,7 @@
 {
   "version": "1.0.4",
   "required": false,
-  "notes": "Updates now install in place: click Update, enter your password, and Kida installs the new version and reopens itself. If Update doesn't respond in Kida 1.0.3, quit Kida and use Download instead this one time.",
+  "notes": "Updates now install in place: click Update, enter your password, and Kiɗa installs the new version and reopens itself. If Update doesn't respond in Kiɗa 1.0.3, quit Kiɗa and download the installer from https://github.com/litcode-dev/kida-desktop-releases/releases/latest",
   "publishedAt": "2026-12-08T18:25:47Z",
   "url": "https://github.com/litcode-dev/kida-desktop-releases/releases/tag/v1.0.4",
   "platforms": {
