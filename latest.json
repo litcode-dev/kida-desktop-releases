@@ -1,16 +1,20 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "required": false,
-  "notes": "Fixed a crash when quitting Kida",
-  "publishedAt": "2026-12-08T14:23:01Z",
-  "url": "https://github.com/litcode-dev/kida-desktop-releases/releases/tag/v1.0.2",
+  "notes": "Updates now install in place: click Update and Kida installs the new version and reopens itself",
+  "publishedAt": "2026-12-08T17:30:48Z",
+  "url": "https://github.com/litcode-dev/kida-desktop-releases/releases/tag/v1.0.3",
   "platforms": {
     "macos": {
-      "url": "https://github.com/litcode-dev/kida-desktop-releases/releases/download/v1.0.2/Kida-1.0.2.pkg",
-      "dmgUrl": "https://github.com/litcode-dev/kida-desktop-releases/releases/download/v1.0.2/Kida-1.0.2.dmg"
+      "url": "https://github.com/litcode-dev/kida-desktop-releases/releases/download/v1.0.3/Kida-1.0.3.pkg",
+      "dmgUrl": "https://github.com/litcode-dev/kida-desktop-releases/releases/download/v1.0.3/Kida-1.0.3.dmg",
+      "sha256": "8c8497d927e2eb2a8a31f8b53ba973e429b5b6331da7976c88e3bd828d57a3d5",
+      "size": 85085287
     },
     "windows": {
-      "url": "https://github.com/litcode-dev/kida-desktop-releases/releases/download/v1.0.2/Kida-1.0.2-windows-x64-setup.exe"
+      "url": "https://github.com/litcode-dev/kida-desktop-releases/releases/download/v1.0.3/Kida-1.0.3-windows-x64-setup.exe",
+      "sha256": "e9712ef53684741fe4f2563c17caf72b3682544d852aa7d8048d205d34346718",
+      "size": 25769154
     }
   }
 }
